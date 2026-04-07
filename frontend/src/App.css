@@ -1,34 +1,116 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Main App Styles */
+.App {
+  min-height: 100vh;
+  background-color: #08080A;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Hero 3D tilt effect container */
+.tilt-container {
+  transform-style: preserve-3d;
+  perspective: 1000px;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Image hover effects */
+.img-hover-zoom {
+  overflow: hidden;
 }
 
-.App-link {
-    color: #61dafb;
+.img-hover-zoom img {
+  transition: transform 0.7s ease-out;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.img-hover-zoom:hover img {
+  transform: scale(1.05);
+}
+
+/* Stagger animation delays */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* Process line */
+.process-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(193, 157, 96, 0.5), transparent);
+}
+
+/* Custom cursor styles for interactive elements */
+.cursor-explore {
+  cursor: crosshair;
+}
+
+/* Portfolio filter active state */
+.filter-active {
+  color: #C19D60;
+  border-color: #C19D60;
+}
+
+/* Smooth page transitions */
+.page-transition {
+  animation: pageEnter 0.6s ease-out forwards;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile menu overlay */
+.mobile-menu-overlay {
+  backdrop-filter: blur(20px);
+  background: rgba(8, 8, 10, 0.95);
+}
+
+/* Service card hover effect */
+.service-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(193, 157, 96, 0.3);
+}
+
+/* Contact form input focus */
+.form-input:focus {
+  border-color: #C19D60;
+  outline: none;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: linear-gradient(145deg, rgba(18, 18, 20, 0.8), rgba(8, 8, 10, 0.9));
+}
+
+/* Button shine effect */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s;
+}
+
+.btn-shine:hover::before {
+  left: 100%;
 }
