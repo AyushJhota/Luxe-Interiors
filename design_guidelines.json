@@ -1,0 +1,99 @@
+{
+  "theme": "Dark",
+  "archetype": "Archetype 5: Jewel & Luxury",
+  "mood": "Cinematic, expensive, moody, structured, architectural",
+  "colors": {
+    "background": "#08080A",
+    "surface": "#121214",
+    "surface_glass": "rgba(255, 255, 255, 0.03)",
+    "primary": "#C19D60",
+    "primary_hover": "#D4AF6E",
+    "text_main": "#FAFAFA",
+    "text_muted": "#8A8A8E",
+    "border": "rgba(255, 255, 255, 0.1)"
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond, serif",
+    "body_font": "Outfit, sans-serif",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-light tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl font-light tracking-tight leading-none",
+      "h3": "text-2xl sm:text-3xl font-light tracking-tight",
+      "h4": "text-lg sm:text-xl font-medium tracking-wide uppercase text-[#C19D60]",
+      "body": "text-base sm:text-lg leading-relaxed text-[#8A8A8E]",
+      "label": "text-xs tracking-[0.2em] uppercase text-[#FAFAFA]"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32 lg:py-48",
+    "grid_strategy": "The Tetris Grid (Bento) for Portfolio, wide asymmetrical gaps (gap-8 to gap-12).",
+    "border_radius": "rounded-none",
+    "glassmorphism": "backdrop-blur-2xl bg-white/5 border border-white/10"
+  },
+  "components": {
+    "navigation": "Sticky, Glassmorphism (bg-black/40 backdrop-blur-xl), border-b border-white/5. Must have visible links on desktop, primary CTA in brass color.",
+    "hero": "Full height 100vh. Dark overlay bg-black/40. Parallax scrolling with framer-motion. Use framer-motion 3D transforms for rotating elements effect if Three.js is unavailable.",
+    "buttons": "Flat background, sharp corners (rounded-none), bg-[#C19D60] text-black hover:bg-[#D4AF6E] transition-all duration-300. Or border border-[#C19D60] text-[#C19D60] hover:bg-[#C19D60] hover:text-black.",
+    "portfolio_card": "Image container overflow-hidden. Image scales up slightly on hover (scale-105 duration-700). Title appears or shifts up on hover. Subtle 1px border border-white/10.",
+    "forms": "Shadcn components completely stripped of their default rounded look. Inputs: rounded-none, bg-transparent, border-b border-white/20 focus:border-[#C19D60] text-white. No heavy borders."
+  },
+  "motion_and_3d": {
+    "libraries": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "scroll_effects": "Framer Motion for scroll-triggered fades (y: 40 to 0, opacity 0 to 1). Smooth momentum scrolling.",
+    "three_js_elements": "Use framer-motion 3D (rotateX, rotateY mapped to mouse position) on hero images to simulate 3D depth without heavy WebGL. Apply Parallax to background."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/12bfb982-1619-4450-9f8f-ebde1f581830/images/a125e1d443bb17e45bc42c6c15cbbbff0ab9e7b665b9bbb00f62bae0dd6a5f5c.png",
+      "description": "Abstract 3D architectural interior composition, cinematic lighting."
+    },
+    "portfolio": [
+      {
+        "url": "https://images.unsplash.com/photo-1639059790587-95625e6b764c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBsaXZpbmclMjByb29tJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc1NTQ4MDAyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern minimalist living room"
+      },
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/12bfb982-1619-4450-9f8f-ebde1f581830/images/9d9607180fc9a8fcc1c0550d6d6e82f242c70df32d3b021f81f216dcf555c690.png",
+        "description": "Luxury bathroom interior, dark stone"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7174113/pexels-photo-7174113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Luxurious spacious living room with large windows"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1638284457192-27d3d0ec51aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBsaXZpbmclMjByb29tJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc1NTQ4MDAyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Living room with premium furniture"
+      }
+    ],
+    "textures_and_details": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/12bfb982-1619-4450-9f8f-ebde1f581830/images/d0c043f71fa3e41a029ff7372cbd2d0e45dc84ef1c49f89be1c36f402c1ae2c5.png",
+        "description": "Dark marble and brushed brass close up, useful for Services or Process background overlays."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1683984208619-69fd7e0233e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwyfHxhcmNoaXRlY3R1cmFsJTIwZGV0YWlscyUyMG1hcmJsZSUyMGJyYXNzfGVufDB8fHx8MTc3NTU0ODAwMnww&ixlib=rb-4.1.0&q=85",
+        "description": "Marble stairs architectural detail"
+      }
+    ],
+    "about_team": {
+      "url": "https://images.pexels.com/photos/8082330/pexels-photo-8082330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Elegant luxury interior scene (fallback for team office vibe)"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install framer-motion, lucide-react, clsx, and tailwind-merge.",
+    "Include `@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Outfit:wght@300;400;500&display=swap');` in your index.css or App.css.",
+    "Configure tailwind.config.js to extend font families: `serif: ['Cormorant Garamond', 'serif']` and `sans: ['Outfit', 'sans-serif']`.",
+    "Add the custom primary color to Tailwind config: `primary: '#C19D60'`.",
+    "Do NOT use standard Shadcn cards for the main layout. Use custom pure HTML/Tailwind divs with asymmetry for the Portfolio Grid.",
+    "For the 3D rotating elements: Wrap key hero images in a framer-motion component that tracks mouse movement to gently tilt on X/Y axes.",
+    "Ensure all dark gradients are smooth and text maintains APCA accessibility standards.",
+    "For the Process section, use an overlapping vertical timeline or a Bento Grid with sharp 1px borders.",
+    "All headings must use the Cormorant Garamond font. Body text uses Outfit.",
+    "MUST include data-testid attributes on all interactive elements like buttons, nav links, and form submit."
+  ]
+}
